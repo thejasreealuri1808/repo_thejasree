@@ -20,5 +20,11 @@ pipeline {
                 archiveArtifacts artifacts: 'target/*.jar', fingerprint: true
             }
         }
+	 stage('list down') {
+            steps {
+               sh 'ls target' 
+            }
+        }
+
     }
 }
